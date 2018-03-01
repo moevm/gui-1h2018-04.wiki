@@ -28,3 +28,4 @@
 
 * Архитектура приложения 
   * Диаграмма компонентов
+![](https://github.com/moevm/gui-1h2018-04/blob/master/D.PNG?raw=true)
