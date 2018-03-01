@@ -27,4 +27,5 @@
      3. Организация переводчика и словаря
 
 * Диаграмма 
+
 ![](https://github.com/moevm/gui-1h2018-04/blob/master/D.PNG?raw=true)
